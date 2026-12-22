@@ -1,3 +1,3 @@
-print("Hello project65")
+print("Hello из ветки conflict")
 print("Версия 2")
 print("Новая функция")
